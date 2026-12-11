@@ -1,0 +1,4 @@
+# Lint rules are kept minimal for this project.
+analyzer:
+  exclude:
+    - build/**
